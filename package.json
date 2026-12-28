@@ -23,7 +23,7 @@
     "grunt-contrib-watch": "~0.2.0",
     "grunt-contrib-sass": "~0.8.1",
     "grunt-contrib-connect": "~0.2.0",
-    "grunt": "~0.4.0"
+    "grunt": "~1.6.3"
   },
   "browser": {
     "spin.js": "./js/spin.js"
